@@ -1,1 +1,1 @@
-"""Quantum algorithms — Grover's search, Deutsch-Jozsa, quantum Fourier transform."""
+"""Quantum algorithms: Grover's search, Deutsch-Jozsa, and QFT."""

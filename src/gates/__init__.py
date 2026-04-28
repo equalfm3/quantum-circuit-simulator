@@ -1,1 +1,1 @@
-"""Quantum gate implementations — single-qubit, multi-qubit, and parameterized gates."""
+"""Quantum gate implementations for single-qubit and multi-qubit operations."""

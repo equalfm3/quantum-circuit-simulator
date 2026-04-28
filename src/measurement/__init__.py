@@ -1,1 +1,1 @@
-"""Quantum measurement — Born rule sampling, expectation values, and tomography."""
+"""Quantum measurement: Born rule sampling, expectation values, and tomography."""

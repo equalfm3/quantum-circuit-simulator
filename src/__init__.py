@@ -1,1 +1,1 @@
-"""Quantum Circuit Simulator — qubit states, quantum gates, measurement, and quantum algorithms."""
+"""Quantum circuit simulator: state vectors, gates, measurement, and algorithms."""

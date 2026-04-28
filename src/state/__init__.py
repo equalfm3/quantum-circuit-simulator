@@ -1,1 +1,1 @@
-"""Qubit state representation — state vectors, density matrices, and Bloch sphere visualization."""
+"""Quantum state representations: state vectors, density matrices, and Bloch sphere."""
